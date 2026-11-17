@@ -1,0 +1,3 @@
+Artículo 41 septies. Justificación y control de las compensaciones económicas y obligaciones de colaboración.
+Las entidades beneficiarias de las compensaciones económicas que regula este capítulo se tienen que someter a las actuaciones de control de la actividad económica y financiera que corresponda a los órganos de control competentes del Ayuntamiento de Palma y de la Sindicatura de Cuentas de las Illes Balears, para lo cual tienen que prestar la colaboración necesaria y aportar toda la información que se les requiera en el ejercicio de las actuaciones mencionadas.
+Se añade por el art. 14 de la Ley 5/2026, de 13 de noviembre. Ref. BOE-A-2026-25363

@@ -1,0 +1,8 @@
+Artículo 20 bis. Gerencia del Ayuntamiento de Palma.
+1. Con el fin de garantizar la transversalidad, eficacia y coherencia ejecutiva de la acción de gobierno, el Ayuntamiento de Palma podrá contar con una Gerencia del Ayuntamiento, como máximo órgano directivo con responsabilidades ejecutivas de dirección estratégica municipal, bajo la dependencia directa del alcalde o alcaldesa o del miembro de la Junta de Gobierno en quien delegue, de conformidad con la legislación aplicable.
+2. A la Gerencia del Ayuntamiento de Palma le podrán corresponder, entre otras que le puedan ser atribuidas o delegadas, las siguientes funciones:
+a) La coordinación interdepartamental de las diferentes áreas de gobierno del Ayuntamiento de Palma y de los organismos que integran su sector público instrumental para la planificación, seguimiento y control de la ejecución de las políticas públicas transversales.
+b) La tramitación, seguimiento, evaluación y control de ejecución del Plan de Actuación Municipal.
+c) El impulso, planificación y coordinación de las áreas de gobierno implicadas en cuanto al diseño, tramitación y ejecución de los proyectos e intervenciones municipales que, por su envergadura y dimensión, tengan una relevancia estratégica y significación global para el término municipal de Palma.
+3. La Gerencia del Ayuntamiento de Palma tendrá la condición de órgano directivo y podrá organizarse a su vez en otros órganos directivos bajo su dependencia, así como en departamentos, servicios, secciones y otras unidades inferiores o asimiladas.
+Se añade por el art. 11 de la Ley 5/2026, de 13 de noviembre. Ref. BOE-A-2026-25363
