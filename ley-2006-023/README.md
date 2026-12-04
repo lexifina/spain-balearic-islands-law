@@ -1,10 +1,10 @@
 # Ley 23/2006, de 20 de diciembre, de capitalidad de Palma de Mallorca.
 
-Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force: 2025-05-18) · <https://www.boe.es/buscar/act.php?id=BOE-A-2007-1896>
+Ley 23/2006, de 20 de diciembre · 10 versions, from 2006-12-31 (latest in force: 2026-11-17) · <https://www.boe.es/buscar/act.php?id=BOE-A-2007-1896>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Artículo 1 | [art-001.md](art-001.md) | 0 |  |
+| Artículo 1 | [art-001.md](art-001.md) | 1 | 2026-11-17 |
 | Artículo 2 | [art-002.md](art-002.md) | 0 |  |
 | Artículo 3 | [art-003.md](art-003.md) | 0 |  |
 | Artículo 4 | [art-004.md](art-004.md) | 0 |  |
@@ -13,17 +13,18 @@ Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force:
 | Artículo 7 | [art-007.md](art-007.md) | 0 |  |
 | Artículo 8 | [art-008.md](art-008.md) | 0 |  |
 | Artículo 9 | [art-009.md](art-009.md) | 0 |  |
-| Artículo 10 | [art-010.md](art-010.md) | 0 |  |
-| Artículo 11 | [art-011.md](art-011.md) | 0 |  |
+| Artículo 10 | [art-010.md](art-010.md) | 1 | 2026-11-17 |
+| Artículo 11 | [art-011.md](art-011.md) | 1 | 2026-11-17 |
 | Artículo 12 | [art-012.md](art-012.md) | 0 |  |
 | Artículo 13 | [art-013.md](art-013.md) | 0 |  |
 | Artículo 14 | [art-014.md](art-014.md) | 0 |  |
 | Artículo 15 | [art-015.md](art-015.md) | 0 |  |
-| Artículo 16 | [art-016.md](art-016.md) | 0 |  |
-| Artículo 17 | [art-017.md](art-017.md) | 0 |  |
+| Artículo 16 | [art-016.md](art-016.md) | 1 | 2026-11-17 |
+| Artículo 17 | [art-017.md](art-017.md) | 1 | 2026-11-17 |
 | Artículo 18 | [art-018.md](art-018.md) | 0 |  |
-| Artículo 19 | [art-019.md](art-019.md) | 0 |  |
+| Artículo 19 | [art-019.md](art-019.md) | 1 | 2026-11-17 |
 | Artículo 20 | [art-020.md](art-020.md) | 0 |  |
+| Artículo 20 bis | [art-020-bis.md](art-020-bis.md) | 1 | 2026-11-17 |
 | Artículo 21 | [art-021.md](art-021.md) | 0 |  |
 | Artículo 22 | [art-022.md](art-022.md) | 0 |  |
 | Artículo 23 | [art-023.md](art-023.md) | 1 | 2008-06-22 |
@@ -31,9 +32,11 @@ Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force:
 | Artículo 25 | [art-025.md](art-025.md) | 0 |  |
 | Artículo 26 | [art-026.md](art-026.md) | 0 |  |
 | Artículo 27 | [art-027.md](art-027.md) | 0 |  |
+| Artículo 27 bis | [art-027-bis.md](art-027-bis.md) | 1 | 2026-11-17 |
 | Artículo 28 | [art-028.md](art-028.md) | 0 |  |
 | Artículo 29 | [art-029.md](art-029.md) | 1 | 2008-06-22 |
 | Artículo 30 | [art-030.md](art-030.md) | 1 | 2008-06-22 |
+| Artículo 30 bis | [art-030-bis.md](art-030-bis.md) | 1 | 2026-11-17 |
 | Artículo 31 | [art-031.md](art-031.md) | 0 |  |
 | Artículo 32 | [art-032.md](art-032.md) | 0 |  |
 | Artículo 33 | [art-033.md](art-033.md) | 0 |  |
@@ -45,6 +48,12 @@ Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force:
 | Artículo 39 | [art-039.md](art-039.md) | 0 |  |
 | Artículo 40 | [art-040.md](art-040.md) | 0 |  |
 | Artículo 41 | [art-041.md](art-041.md) | 0 |  |
+| Artículo 41 bis | [art-041-bis.md](art-041-bis.md) | 1 | 2026-11-17 |
+| Artículo 41 quáter | [art-041-quater.md](art-041-quater.md) | 1 | 2026-11-17 |
+| Artículo 41 quinquies | [art-041-quinquies.md](art-041-quinquies.md) | 1 | 2026-11-17 |
+| Artículo 41 septies | [art-041-septies.md](art-041-septies.md) | 1 | 2026-11-17 |
+| Artículo 41 sexies | [art-041-sexies.md](art-041-sexies.md) | 1 | 2026-11-17 |
+| Artículo 41 ter | [art-041-ter.md](art-041-ter.md) | 1 | 2026-11-17 |
 | Artículo 42 | [art-042.md](art-042.md) | 0 |  |
 | Artículo 43 | [art-043.md](art-043.md) | 0 |  |
 | Artículo 44 | [art-044.md](art-044.md) | 0 |  |
@@ -69,8 +78,8 @@ Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force:
 | Artículo 63 | [art-063.md](art-063.md) | 0 |  |
 | Artículo 64 | [art-064.md](art-064.md) | 0 |  |
 | Artículo 65 | [art-065.md](art-065.md) | 0 |  |
-| Artículo 66 | [art-066.md](art-066.md) | 0 |  |
-| Artículo 67 | [art-067.md](art-067.md) | 0 |  |
+| Artículo 66 | [art-066.md](art-066.md) | 1 | 2026-11-17 |
+| Artículo 67 | [art-067.md](art-067.md) | 1 | 2026-11-17 |
 | Artículo 68 | [art-068.md](art-068.md) | 0 |  |
 | Artículo 69 | [art-069.md](art-069.md) | 0 |  |
 | Artículo 70 | [art-070.md](art-070.md) | 0 |  |
@@ -88,7 +97,8 @@ Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force:
 | Artículo 82 | [art-082.md](art-082.md) | 0 |  |
 | Artículo 83 | [art-083.md](art-083.md) | 0 |  |
 | Artículo 84 | [art-084.md](art-084.md) | 0 |  |
-| Artículo 85 | [art-085.md](art-085.md) | 0 |  |
+| Artículo 85 | [art-085.md](art-085.md) | 1 | 2026-11-17 |
+| Artículo 85 bis | [art-085-bis.md](art-085-bis.md) | 1 | 2026-11-17 |
 | Artículo 86 | [art-086.md](art-086.md) | 0 |  |
 | Artículo 87 | [art-087.md](art-087.md) | 0 |  |
 | Artículo 88 | [art-088.md](art-088.md) | 0 |  |
@@ -102,11 +112,12 @@ Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force:
 | Artículo 95 | [art-095.md](art-095.md) | 0 |  |
 | Artículo 96 | [art-096.md](art-096.md) | 0 |  |
 | Artículo 97 | [art-097.md](art-097.md) | 0 |  |
+| Artículo 97 bis | [art-097-bis.md](art-097-bis.md) | 1 | 2026-11-17 |
 | Artículo 98 | [art-098.md](art-098.md) | 0 |  |
-| Artículo 99 | [art-099.md](art-099.md) | 0 |  |
-| Artículo 100 | [art-100.md](art-100.md) | 0 |  |
+| Artículo 99 | [art-099.md](art-099.md) | 1 | 2026-11-17 |
+| Artículo 100 | [art-100.md](art-100.md) | 1 | 2026-11-17 |
 | Artículo 101 | [art-101.md](art-101.md) | 0 |  |
-| Artículo 102 | [art-102.md](art-102.md) | 0 |  |
+| Artículo 102 | [art-102.md](art-102.md) | 1 | 2026-11-17 |
 | Artículo 103 | [art-103.md](art-103.md) | 0 |  |
 | Artículo 104 | [art-104.md](art-104.md) | 0 |  |
 | Artículo 105 | [art-105.md](art-105.md) | 0 |  |
@@ -122,14 +133,16 @@ Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force:
 | Artículo 115 | [art-115.md](art-115.md) | 0 |  |
 | Artículo 116 | [art-116.md](art-116.md) | 0 |  |
 | Artículo 117 | [art-117.md](art-117.md) | 0 |  |
-| Artículo 118 | [art-118.md](art-118.md) | 0 |  |
+| Artículo 118 | [art-118.md](art-118.md) | 1 | 2026-11-17 |
 | Artículo 119 | [art-119.md](art-119.md) | 0 |  |
 | Artículo 120 | [art-120.md](art-120.md) | 0 |  |
 | Artículo 121 | [art-121.md](art-121.md) | 0 |  |
 | Artículo 122 | [art-122.md](art-122.md) | 0 |  |
-| Artículo 123 | [art-123.md](art-123.md) | 0 |  |
+| Artículo 123 | [art-123.md](art-123.md) | 1 | 2026-11-17 |
 | Artículo 124 | [art-124.md](art-124.md) | 0 |  |
-| Artículo 125 | [art-125.md](art-125.md) | 0 |  |
+| Artículo 125 | [art-125.md](art-125.md) | 1 | 2026-11-17 |
+| Artículo 125 bis | [art-125-bis.md](art-125-bis.md) | 1 | 2026-11-17 |
+| Artículo 125 ter | [art-125-ter.md](art-125-ter.md) | 1 | 2026-11-17 |
 | Artículo 126 | [art-126.md](art-126.md) | 0 |  |
 | Artículo 127 | [art-127.md](art-127.md) | 0 |  |
 | Artículo 128 | [art-128.md](art-128.md) | 0 |  |
@@ -144,28 +157,34 @@ Ley 23/2006, de 20 de diciembre · 9 versions, from 2006-12-31 (latest in force:
 | Artículo 137 | [art-137.md](art-137.md) | 0 |  |
 | Artículo 138 | [art-138.md](art-138.md) | 0 |  |
 | Artículo 139 | [art-139.md](art-139.md) | 0 |  |
+| Artículo 139 bis | [art-139-bis.md](art-139-bis.md) | 1 | 2026-11-17 |
 | Artículo 140 | [art-140.md](art-140.md) | 0 |  |
 | Artículo 141 | [art-141.md](art-141.md) | 0 |  |
-| Artículo 142 | [art-142.md](art-142.md) | 3 | 2025-05-18 |
-| Artículo 143 | [art-143.md](art-143.md) | 0 |  |
+| Artículo 142 | [art-142.md](art-142.md) | 4 | 2026-11-17 |
+| Artículo 143 | [art-143.md](art-143.md) | 1 | 2026-11-17 |
 | Artículo 144 | [art-144.md](art-144.md) | 0 |  |
 | Artículo 145 | [art-145.md](art-145.md) | 0 |  |
 | Artículo 146 | [art-146.md](art-146.md) | 0 |  |
 | Artículo 147 | [art-147.md](art-147.md) | 0 |  |
 | Artículo 148 | [art-148.md](art-148.md) | 0 |  |
-| Artículo 149 | [art-149.md](art-149.md) | 0 |  |
-| Artículo 150 | [art-150.md](art-150.md) | 0 |  |
-| Artículo 151 | [art-151.md](art-151.md) | 0 |  |
-| Artículo 152 | [art-152.md](art-152.md) | 0 |  |
-| Artículo 153 | [art-153.md](art-153.md) | 0 |  |
+| Artículo 149 | [art-149.md](art-149.md) | 1 | 2026-11-17 |
+| Artículo 150 | [art-150.md](art-150.md) | 1 | 2026-11-17 |
+| Artículo 151 | [art-151.md](art-151.md) | 1 | 2026-11-17 |
+| Artículo 152 | [art-152.md](art-152.md) | 1 | 2026-11-17 |
+| Artículo 153 | [art-153.md](art-153.md) | 1 | 2026-11-17 |
 | Disposición adicional primera | [da-01.md](da-01.md) | 0 |  |
 | Disposición adicional segunda | [da-02.md](da-02.md) | 0 |  |
 | Disposición adicional tercera | [da-03.md](da-03.md) | 0 |  |
 | Disposición adicional cuarta | [da-04.md](da-04.md) | 1 | 2012-06-15 |
 | Disposición adicional quinta | [da-05.md](da-05.md) | 1 | 2016-12-11 |
+| Disposición adicional sexta | [da-06.md](da-06.md) | 1 | 2026-11-17 |
+| Disposición adicional séptima | [da-07.md](da-07.md) | 1 | 2026-11-17 |
+| Disposición adicional octava | [da-08.md](da-08.md) | 1 | 2026-11-17 |
+| Disposición adicional novena | [da-09.md](da-09.md) | 1 | 2026-11-17 |
 | Disposición final | [df.md](df.md) | 0 |  |
 | Disposición transitoria primera | [dt-01.md](dt-01.md) | 0 |  |
 | Disposición transitoria segunda | [dt-02.md](dt-02.md) | 2 | 2008-06-22 |
+| Disposición transitoria tercera | [dt-03.md](dt-03.md) | 1 | 2026-11-17 |
 | Firma | [firma.md](firma.md) | 0 |  |
 | Nota inicial | [nota-inicial.md](nota-inicial.md) | 3 | 2016-12-11 |
 | Preámbulo | [preambulo.md](preambulo.md) | 0 |  |

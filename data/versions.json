@@ -1576,6 +1576,12 @@
      "units": 133,
      "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-1999-2945",
      "sha256": "37da6bac411f73e5badc677dfaa37c4ae20b850de7e15533b947062fd2e67a21"
+    },
+    {
+     "from": "2026-11-17",
+     "units": 134,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-1999-2945",
+     "sha256": "fc9fbc0cb4d827c6dddbdcac19d7af67080112c20dc0671d549d006ea73c56dc"
     }
    ]
   },
@@ -3848,6 +3854,12 @@
      "units": 165,
      "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-1896",
      "sha256": "169a51aeb97eddfd38243ef5af39ae193ccdc6a1649771b14e9020888585c56e"
+    },
+    {
+     "from": "2026-11-17",
+     "units": 184,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2007-1896",
+     "sha256": "0a94eb48a815ea5f648b87eb150830bcd68f20199584a695aac5f80b924a07ab"
     }
    ]
   },
@@ -7184,6 +7196,12 @@
      "units": 152,
      "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2018-9774",
      "sha256": "6f2b5dcc34f8079d7da88047b74618ac6a83d44bca8d93c30ca29688efd9e31d"
+    },
+    {
+     "from": "2026-11-17",
+     "units": 153,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2018-9774",
+     "sha256": "75e859562b102c5e0a290202be0c7c2cad4d5fd8ec0e72e44cdf948433f1438a"
     }
    ]
   },
@@ -8988,6 +9006,12 @@
      "units": 126,
      "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2026-15579",
      "sha256": "df588b0c46cf1e5e103d12d56d4dc2ce5f98f6e3c45474d6867ac1da7aa9ed82"
+    },
+    {
+     "from": "2026-11-17",
+     "units": 127,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2026-15579",
+     "sha256": "36be92970b1f71d43dc4553a85bb005dbee3f03f3e9d6bc3423d1132e52be7cd"
     }
    ]
   },

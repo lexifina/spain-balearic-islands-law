@@ -1,6 +1,6 @@
 # Ley 5/2018, de 19 de junio, de la vivienda de las Illes Balears.
 
-Ley 5/2018, de 19 de junio · 15 versions, from 2018-06-27 (latest in force: 2026-06-14) · <https://www.boe.es/buscar/act.php?id=BOE-A-2018-9774>
+Ley 5/2018, de 19 de junio · 16 versions, from 2018-06-27 (latest in force: 2026-11-17) · <https://www.boe.es/buscar/act.php?id=BOE-A-2018-9774>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -134,6 +134,7 @@ Ley 5/2018, de 19 de junio · 15 versions, from 2018-06-27 (latest in force: 202
 | Disposición adicional duodécima | [da-12.md](da-12.md) | 1 | 2020-03-06 |
 | Disposición adicional decimoctava | [da-18.md](da-18.md) | 2 | 2021-11-13 |
 | Disposición adicional vigésima | [da-20.md](da-20.md) | 1 | 2026-06-14 |
+| Disposición adicional vigésimo segunda | [da-22.md](da-22.md) | 1 | 2026-11-17 |
 | Disposición adicional decimocuarta | [da-decimocuarta.md](da-decimocuarta.md) | 0 |  |
 | Disposición adicional decimonovena | [da-decimonovena.md](da-decimonovena.md) | 1 | 2024-12-14 |
 | Disposición adicional decimoquinta | [da-decimoquinta.md](da-decimoquinta.md) | 0 |  |

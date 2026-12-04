@@ -1,6 +1,6 @@
 # Ley 12/1998, de 21 de diciembre, del Patrimonio Histórico de las Illes Balears.
 
-Ley 12/1998, de 21 de diciembre · 13 versions, from 1998-12-30 (latest in force: 2022-08-10) · <https://www.boe.es/buscar/act.php?id=BOE-A-1999-2945>
+Ley 12/1998, de 21 de diciembre · 14 versions, from 1998-12-30 (latest in force: 2026-11-17) · <https://www.boe.es/buscar/act.php?id=BOE-A-1999-2945>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -96,6 +96,7 @@ Ley 12/1998, de 21 de diciembre · 13 versions, from 1998-12-30 (latest in force
 | Artículo 90 | [art-090.md](art-090.md) | 0 |  |
 | Artículo 91 | [art-091.md](art-091.md) | 0 |  |
 | Artículo 92 | [art-092.md](art-092.md) | 0 |  |
+| Artículo 92 bis | [art-092-bis.md](art-092-bis.md) | 1 | 2026-11-17 |
 | Artículo 93 | [art-093.md](art-093.md) | 0 |  |
 | Artículo 94 | [art-094.md](art-094.md) | 0 |  |
 | Artículo 95 | [art-095.md](art-095.md) | 0 |  |
