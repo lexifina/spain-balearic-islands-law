@@ -1,6 +1,6 @@
 # Ley 4/2026, de 11 de junio, de medidas urgentes para acelerar proyectos estratégicos que contribuyan a la transformación económica de las Illes Balears y de otras medidas de simplificación y racionalización administrativas.
 
-Ley 4/2026, de 11 de junio · 1 versions, from 2026-07-14 (latest in force: 2026-07-14) · <https://www.boe.es/buscar/act.php?id=BOE-A-2026-15579>
+Ley 4/2026, de 11 de junio · 2 versions, from 2026-07-14 (latest in force: 2026-11-17) · <https://www.boe.es/buscar/act.php?id=BOE-A-2026-15579>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -19,7 +19,7 @@ Ley 4/2026, de 11 de junio · 1 versions, from 2026-07-14 (latest in force: 2026
 | Artículo 13 | [art-013.md](art-013.md) | 0 |  |
 | Artículo 14 | [art-014.md](art-014.md) | 0 |  |
 | Artículo 15 | [art-015.md](art-015.md) | 0 |  |
-| Artículo 16 | [art-016.md](art-016.md) | 0 |  |
+| Artículo 16 | [art-016.md](art-016.md) | 1 | 2026-11-17 |
 | Artículo 17 | [art-017.md](art-017.md) | 0 |  |
 | Artículo 18 | [art-018.md](art-018.md) | 0 |  |
 | Artículo 19 | [art-019.md](art-019.md) | 0 |  |
@@ -48,6 +48,7 @@ Ley 4/2026, de 11 de junio · 1 versions, from 2026-07-14 (latest in force: 2026
 | Disposición adicional séptima | [da-07.md](da-07.md) | 0 |  |
 | Disposición adicional octava | [da-08.md](da-08.md) | 0 |  |
 | Disposición adicional novena | [da-09.md](da-09.md) | 0 |  |
+| Disposición adicional décima | [da-10.md](da-10.md) | 1 | 2026-11-17 |
 | Disposición derogatoria única | [dd-unica.md](dd-unica.md) | 0 |  |
 | Disposición final primera | [df-01.md](df-01.md) | 0 |  |
 | Disposición final segunda | [df-02.md](df-02.md) | 0 |  |
