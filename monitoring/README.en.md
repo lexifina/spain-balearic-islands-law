@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Balearic Islands only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-04 06:20 UTC, BOE consolidated legislation, autonomous communities (open data): 36 addresses read; 1 added, 8 changed, 0 removed; changes found; 4 not published, 0 of them with no reason.
+**Last check:** 2026-12-05 06:20 UTC, BOE consolidated legislation, autonomous communities (open data): 28 addresses read; 0 added, 0 changed, 0 removed; no change; 4 not published, 0 of them with no reason. Flags: `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-04 06:20 UTC | changes found | watched |
+| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-05 06:20 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 06:19](checks/2026-12.md#es-boe-autonomico-20261205t061918z) | boe-autonomico | 28 | 0 | 0 | 0 | 4 (0) | no change `audit-disagrees` | — |
 | [2026-12-04 06:18](checks/2026-12.md#es-boe-autonomico-20261204t061847z) | boe-autonomico | 36 | 1 | 8 | 0 | 4 (0) | changes found | [2](https://github.com/lexifina/spain-balearic-islands-law/compare/dd0159781504...a0f7d2957a26) |
 | [2026-12-03 06:18](checks/2026-12.md#es-boe-autonomico-20261203t061845z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | no change `audit-disagrees` | — |
 | [2026-12-02 06:17](checks/2026-12.md#es-boe-autonomico-20261202t061752z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | no change | — |
