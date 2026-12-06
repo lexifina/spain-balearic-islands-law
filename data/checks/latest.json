@@ -1,21 +1,23 @@
 {
- "generated": "2026-12-05T06:33:32Z",
+ "generated": "2026-12-06T06:46:42Z",
  "latest": {
   "boe-autonomico|spain/balearic-islands/acts": {
    "attempt": 1,
    "audit": {
     "examples": [
-     "BOE-A-2010-13242: 2 of 119 blocks of the page not found here; 673 of 127962 letters here not on the page as such"
+     "BOE-A-2011-7338: 0 of 26 blocks of the page not found here; 895 of 21497 letters here not on the page as such",
+     "BOE-A-2011-7709: 0 of 81 blocks of the page not found here; 3648 of 87793 letters here not on the page as such",
+     "BOE-A-2012-10610: 4 of 223 blocks of the page not found here; 886 of 330555 letters here not on the page as such"
     ],
-    "match_neither": 1,
-    "match_new": 7,
+    "match_neither": 3,
+    "match_new": 5,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
     "sampled": 8,
     "unread": 0
    },
    "census": {
-    "awaiting_text": 3,
+    "awaiting_text": 1,
     "checked": 8,
     "current": 265,
     "gone": 0,
@@ -28,19 +30,19 @@
     "repo": 265,
     "source_in_scope": 266
    },
-   "check_id": "es-boe-autonomico-20261205T061918Z",
+   "check_id": "es-boe-autonomico-20261206T063252Z",
    "commits": null,
    "corpus": "spain/balearic-islands/acts",
    "error": null,
-   "finished": "2026-12-05T06:20:03Z",
+   "finished": "2026-12-06T06:33:36Z",
    "flags": [
     {
-     "detail": "1 of 8 read again by a second route disagree",
+     "detail": "3 of 8 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
-   "gap": 4,
-   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:28 UTC for the 20 Spanish corpora (check es-boe-estatal-20261205T052759Z); this repository's data run to 2026-11-05",
+   "gap": 2,
+   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:42 UTC for the 20 Spanish corpora (check es-boe-estatal-20261206T054221Z); this repository's data run to 2026-11-05",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -55,9 +57,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-04T23:10:02Z",
+   "snapshot": "2026-12-05T06:15:30Z",
    "source": "boe-autonomico",
-   "started": "2026-12-05T06:19:18Z",
+   "started": "2026-12-06T06:32:52Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
