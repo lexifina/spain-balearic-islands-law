@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Balearic Islands only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-08 06:26 UTC, BOE consolidated legislation, autonomous communities (open data): 28 addresses read; 0 added, 0 changed, 0 removed; no change; 2 not published, 0 of them with no reason. Flags: `audit-disagrees`.
+**Last check:** 2026-12-09 16:21 UTC, BOE consolidated legislation, autonomous communities (open data): 28 addresses read; 0 added, 0 changed, 0 removed; no change; 2 not published, 0 of them with no reason. Flags: `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-08 06:26 UTC | no change | watched |
+| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-09 16:21 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 16:21](checks/2026-12.md#es-boe-autonomico-20261209t162110z) | boe-autonomico | 28 | 0 | 0 | 0 | 2 (0) | no change `audit-disagrees` | — |
 | [2026-12-08 06:25](checks/2026-12.md#es-boe-autonomico-20261208t062541z) | boe-autonomico | 28 | 0 | 0 | 0 | 2 (0) | no change `audit-disagrees` | — |
 | [2026-12-07 06:20](checks/2026-12.md#es-boe-autonomico-20261207t062002z) | boe-autonomico | 28 | 0 | 0 | 0 | 2 (0) | no change `audit-disagrees` | — |
 | [2026-12-06 06:32](checks/2026-12.md#es-boe-autonomico-20261206t063252z) | boe-autonomico | 28 | 0 | 0 | 0 | 2 (0) | no change `audit-disagrees` | — |
