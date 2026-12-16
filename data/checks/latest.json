@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T06:28:23Z",
+ "generated": "2026-12-16T06:23:01Z",
  "latest": {
   "boe-autonomico|spain/balearic-islands/acts": {
    "attempt": 1,
@@ -14,7 +14,7 @@
    },
    "census": {
     "awaiting_text": 1,
-    "checked": 13,
+    "checked": 8,
     "current": 265,
     "gone": 0,
     "held": 265,
@@ -26,47 +26,41 @@
     "repo": 265,
     "source_in_scope": 266
    },
-   "check_id": "es-boe-autonomico-20261215T061401Z",
+   "check_id": "es-boe-autonomico-20261216T060840Z",
    "commits": null,
    "corpus": "spain/balearic-islands/acts",
    "error": null,
-   "finished": "2026-12-15T06:14:57Z",
+   "finished": "2026-12-16T06:09:25Z",
    "flags": [],
    "gap": 2,
-   "note": "the BOE's list of 12508 consolidated norms (8879 Estatal, 3629 Autonómico) was read once at 05:23 UTC for the 20 Spanish corpora (check es-boe-estatal-20261215T052321Z); this repository's data run to 2026-11-05",
-   "outcome": "changed",
+   "note": "the BOE's list of 12509 consolidated norms (8880 Estatal, 3629 Autonómico) was read once at 05:18 UTC for the 20 Spanish corpora (check es-boe-estatal-20261216T051804Z); this repository's data run to 2026-11-05",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 33,
+   "requests": 28,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "BOE-A-2007-4233",
-     "BOE-A-2010-13432",
-     "BOE-A-2010-19486",
-     "BOE-A-2019-3915",
-     "BOE-A-2024-26254"
-    ],
+    "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-14T13:13:31Z",
+   "snapshot": "2026-12-15T12:02:09Z",
    "source": "boe-autonomico",
-   "started": "2026-12-15T06:14:01Z",
+   "started": "2026-12-16T06:08:40Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
     "examples": [],
     "held": 226,
-    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 14 reads, 2.5 s apart), rendered by the repository's own builder (es_ccaa.py and gitlaw_common), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 30 days (8 of 226 swept this check)",
+    "method": "each norm's consolidated XML read again from the BOE (api/legislacion-consolidada/id/<id>, 9 reads, 2.5 s apart), rendered by the repository's own builder (es_ccaa.py and gitlaw_common), and the text in force today compared with the files at the tip of main, git blob by git blob (byte for byte); a rotating sweep reads every held norm within 30 days (8 of 226 swept this check)",
     "ok": true,
     "swept": 8,
     "unread": 0,
-    "versions_checked": 14,
+    "versions_checked": 9,
     "versions_differ": 0
    }
   }
