@@ -6,18 +6,19 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Illes Balears: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2027-01-01 06:07 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 14 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 2 sin publicar, 0 de ellas sin motivo.
+**Última comprobación:** 2027-01-02 08:57 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 14 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 2 sin publicar, 0 de ellas sin motivo.
 
 ## Fuentes
 
 | Fuente | Carpetas | Frecuencia | Última comprobación correcta | Último resultado | Estado |
 | --- | --- | --- | --- | --- | --- |
-| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2027-01-01 06:07 UTC | sin cambios | vigilada |
+| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2027-01-02 08:57 UTC | sin cambios | vigilada |
 
 ## Los últimos 30 días
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 08:57](checks/2027-01.md#es-boe-autonomico-20270102t085738z) | boe-autonomico | 14 | 0 | 0 | 0 | 2 (0) | sin cambios | — |
 | [2027-01-01 06:07](checks/2027-01.md#es-boe-autonomico-20270101t060737z) | boe-autonomico | 14 | 0 | 0 | 0 | 2 (0) | sin cambios | — |
 | [2026-12-31 06:53](checks/2026-12.md#es-boe-autonomico-20261231t065320z) | boe-autonomico | 15 | 0 | 0 | 0 | 2 (0) | sin cambios | — |
 | [2026-12-29 06:10](checks/2026-12.md#es-boe-autonomico-20261229t061050z) | boe-autonomico | 16 | 0 | 0 | 0 | 2 (0) | sin cambios | — |
@@ -42,8 +43,6 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 | [2026-12-06 06:32](checks/2026-12.md#es-boe-autonomico-20261206t063252z) | boe-autonomico | 28 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
 | [2026-12-05 06:19](checks/2026-12.md#es-boe-autonomico-20261205t061918z) | boe-autonomico | 28 | 0 | 0 | 0 | 4 (0) | sin cambios `audit-disagrees` | — |
 | [2026-12-04 06:18](checks/2026-12.md#es-boe-autonomico-20261204t061847z) | boe-autonomico | 36 | 1 | 8 | 0 | 4 (0) | cambios encontrados | [2](https://github.com/lexifina/spain-balearic-islands-law/compare/dd0159781504...a0f7d2957a26) |
-| [2026-12-03 06:18](checks/2026-12.md#es-boe-autonomico-20261203t061845z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
-| [2026-12-02 06:17](checks/2026-12.md#es-boe-autonomico-20261202t061752z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios | — |
 
 ## Compruébelo usted mismo
 
